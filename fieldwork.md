@@ -1,4 +1,3 @@
-# type fieldwork.md
 # Fieldwork
 
 ## Visit
