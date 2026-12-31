@@ -1,1 +1,16 @@
-product_id,product_name,category,brand,model,size,purchase_cost,local_price,online_price,online_platform,observed_date,enquiries,units_sold,notes
+product_id,product_name,category,brand,model,size,purchase_cost,local_price,online_price,online_platform,observed_date,enquiries,units_sold,notes,gender,color,stock_qty
+SH-101,Nike Air Zoom Pegasus 40,Running,Nike,Air Zoom Pegasus 40,9,6500,10795,,,,,,SAMPLE - source not verified,Men,Black/White,14
+SH-102,Adidas Ultraboost Light,Running,Adidas,Ultraboost Light,6,8200,13999,,,,,,SAMPLE - source not verified,Women,Core Black,8
+SH-103,Puma Smashic Casual,Sneakers,Puma,Smashic Casual,8,1850,3499,,,,,,SAMPLE - source not verified,Unisex,White/Navy,25
+SH-104,Bata Comfit Derby,Formal,Bata,Comfit Derby,9,1100,1999,,,,,,SAMPLE - source not verified,Men,Brown,30
+SH-105,Skechers Go Walk Flex,Walking,Skechers,Go Walk Flex,7,3100,5499,,,,,,SAMPLE - source not verified,Women,Grey,18
+SH-106,Woodland Camel Nubuck,Boots,Woodland,Camel Nubuck,10,2600,4295,,,,,,SAMPLE - source not verified,Men,Camel,12
+SH-107,Campus First Running,Sports,Campus,First Running,8,850,1499,,,,,,SAMPLE - source not verified,Men,Navy/Red,40
+SH-108,Red Tape Classic Oxford,Formal,Red Tape,Classic Oxford,9,1300,2499,,,,,,SAMPLE - source not verified,Men,Black,22
+SH-109,Crocs Bayaband Clog,Casual,Crocs,Bayaband Clog,7,1900,3495,,,,,,SAMPLE - source not verified,Unisex,Navy,35
+SH-110,Asics Gel-Kayano 30,Running,Asics,Gel-Kayano 30,10,9500,15999,,,,,,SAMPLE - source not verified,Men,Blue/Yellow,6
+SH-111,Sparx SM-677,Sports,Sparx,SM-677,8,650,1149,,,,,,SAMPLE - source not verified,Men,Grey/Lime,50
+SH-112,Metro Block Heel Sandal,Ethnic/Party,Metro,Block Heel Sandal,6,1250,2290,,,,,,SAMPLE - source not verified,Women,Gold,15
+SH-113,Converse Chuck Taylor All Star,Sneakers,Converse,Chuck Taylor All Star,8,2800,4799,,,,,,SAMPLE - source not verified,Unisex,Optical White,19
+SH-114,Relaxo Bahamas Flip-Flops,Casual,Relaxo,Bahamas Flip-Flops,9,150,299,,,,,,SAMPLE - source not verified,Men,Blue,85
+SH-115,New Balance 574 Core,Sneakers,New Balance,574 Core,9,4800,8999,,,,,,SAMPLE - source not verified,Men,Grey,10
