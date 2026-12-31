@@ -27,3 +27,5 @@ The app reads `data/data.csv`, which currently has column names only.
 - Bad values are warned about, but that row is still counted in some totals.
 - ## About the data
 data/data.csv holds sample rows to show how the app works. Their source is not verified. They are not presented as fieldwork.
+## Demo video
+[Watch the demo](https://drive.google.com/file/d/1o8Y8p8sTHuENN5xhgTa-hEuI7i7w4p3q/view?usp=drivesdk)
