@@ -25,3 +25,5 @@ The app reads `data/data.csv`, which currently has column names only.
 - It does not fetch online prices or find trends outside the shop's own records.
 - It does not know why a customer did not buy unless that is recorded.
 - Bad values are warned about, but that row is still counted in some totals.
+- ## About the data
+data/data.csv holds sample rows to show how the app works. Their source is not verified. They are not presented as fieldwork.
